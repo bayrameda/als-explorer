@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+data/cohort.duckdb
+.DS_Store
+data/audit.duckdb
+CLAUDE.md

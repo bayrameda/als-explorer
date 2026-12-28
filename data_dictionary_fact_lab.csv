@@ -1,0 +1,6 @@
+field,type,unit,valid values,required,source,description
+patient_id,text,,,yes,labs.patient_id,Patient the result belongs to.
+collection_date,date,,,yes,labs.collection_date,Sample collection date.
+analyte,category,,"nfl, creatinine, ck, albumin",,labs.analyte,"Measured analyte, lower-cased."
+value,number,,,,labs.value + labs.unit,"Result value, converted to the canonical unit."
+unit,text,,,,derived,Canonical unit for the analyte.
